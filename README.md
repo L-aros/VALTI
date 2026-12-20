@@ -30,7 +30,7 @@ VALTI 是一个基于 Cloudflare Workers 的 15 题人格测试项目：以 MBTI
 ├── worker.js             # Cloudflare Worker API
 ├── wrangler.jsonc        # Workers 配置
 ├── README.md             # 项目说明、题库与结果逻辑
-├── LICENSE               # MIT License
+├── LICENSE               # MITNC-1.0 License
 └── TEMLATE/              # 参考模板，不参与线上部署
 ```
 
@@ -168,4 +168,4 @@ Workers 根据计算出的 MBTI，映射到固定的 16 个特工结果。
 
 ## 开源协议
 
-MIT
+[MITNC-1.0](./LICENSE)
